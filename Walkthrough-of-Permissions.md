@@ -1,11 +1,11 @@
 ### Summary
 
 1. Every resource has one user (owner) and one group. This includes Users and Groups (Users own themselves and Groups' groups are themselves).
-2. Groups have parent groups. Thus the entire structure form 1 or more b-tree structures. This means that we can find all the children of a group, or determine which of two related groups have higher status.
+2. Groups have parent groups. Thus the entire structure forms 1 or more b-tree structures. This means that we can find all the children of a group, or determine which of two related groups have higher status.
 3. Users can be members of multiple groups, although not more than one in the same tree.
-4. When a user requests a resource, the backend determines whether the user is 'owner', 'group', or 'world' for this resource. ([Sound familiar?](http://www.dartmouth.edu/~rc/help/faq/permissions.html))
+4. When a user requests a resource, the backend determines whether the user is 'owner', 'group', or 'world' for this resource. ([This should sound familiar.](http://www.dartmouth.edu/~rc/help/faq/permissions.html))
 **For more on 1-4, see [The User-Group Model](The-user-group-model).**
-5. There's a master configuration dictionary that records what, precisely, user/group/world is entitled to read/write/execute on this resource. These permissions are set on the resource's fields (model fields and properties) and methods ('GET','PUT','DELETE').
+5. There's a master configuration dictionary that records what, precisely, user/group/world is entitled to read/write/execute on this resource. These permissions are set on the resource's fields (model fields and properties) and methods ('GET','PUT','DELETE', along with custom methods such as 'UPVOTE' or 'FLAG', which decompose into combinations of 'GET','PUT','POST' or 'DELETE').
 6. The permissions also determine, via the execute bit, what actions the user can take from this resource. 
 7. Therefore, in a highly compact way, these octal bits determine a) what the user can see for this resource; and b) What actions the user can perform from here (including going to another resource).
 **See [Permissions Codes](Permissions-codes) for the above.**
