@@ -5,7 +5,7 @@ Every user belongs to one or more groups.
 
 To determine if the request.user is 'owner', 'group' or 'world' per resource, we reason among the user/group of the request.user and the resource. Then we read the permissions dictionary, narrowed to that user_type and away we go.
 
-Figuring "owner" and "world" is easy. Owner: request.user = resource.user, move on. "World" = none of the above.
+Figuring "owner" and "world" is easy. If the user in the request is the same as the owner of the resource, move on. "World" = none of the above.
 
 Groups, however, are more complex.
 
