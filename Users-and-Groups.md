@@ -36,7 +36,7 @@ For one reason, members of one group can create resources in their group, and me
 
 For another, we can give extra privileges to certain groups. This lets us have admin, staff and users, and any level of shades in between. We use special configs to grant extra privileges to specific groups -- without necessarily having them as superusers.
 
-This is important because part of our audience is going to be tech types, who will create Challenges and Skillsets and other basic elements; approve Entries and post new Resources, and so on. But we don't want to have to make such users go through the admin site or give them superuser priveleges. We may even want to give members of certain groups the ability to make new resources *within their own groups*, but not within others.
+This is important because part of our audience is going to be tech types, who will create Challenges and Skillsets and other basic elements; approve Entries and post new Resources, and so on. But we don't want to have to make such users go through the admin site or give them superuser privileges. We may even want to give members of certain groups the ability to make new resources *within their own groups*, but not within others.
 
 So there's a lot of figuring and abstraction here, but there's also a lot of potential power in a compact space.
 
